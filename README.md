@@ -40,7 +40,15 @@ python train.py -b 1 -v 20 --useLog --epochs 200
 If you use our code or pretrained models, please cite as following:
 
 ```
-
+@inproceedings{luo2024single,
+  title={Single-image SVBRDF estimation with learned gradient descent},
+  booktitle={Computer graphics forum},
+  volume={43},
+  number={2},
+  pages={e15018},
+  year={2024},
+  organization={Wiley Online Library}
+}
 
 ```
 
